@@ -1,0 +1,12 @@
+format = 1
+
+id = "qol"
+name = "Command++ QoL"
+version = "0.1.0"
+entry = "qol.main:register"
+min_cmdpp = "0.1.2"
+
+description = "Quality-of-life commands for Command++."
+author = "Armaan"
+commands = ["qol", "qol.time", "qol.cwd"]
+capabilities = ["filesystem"]

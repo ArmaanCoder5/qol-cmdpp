@@ -1,2 +1,8 @@
-# qol-cmdpp
-Command++ QoLs is a plugin for Command++ that adds some extra features.
+# Command++ QoL (qol)
+
+Quality-of-life commands for Command++.
+
+Commands:
+- qol
+- qol time
+- qol cwd
